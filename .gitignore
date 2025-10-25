@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.nyc_output
+
+# Production
+build/
+dist/
+out/
+
+# Misc
+.DS_Store
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Coverage
+coverage.json
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+
+# Gas reports
+gas-report.txt
+
+# Deployment
+deployments/localhost/
+deployments/hardhat/
+
+# Temp
+tmp/
+temp/
